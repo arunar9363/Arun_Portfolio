@@ -189,7 +189,7 @@
 
     // --- 11. Typing animation for hero subtitle ---
     (function typeWriterEffect() {
-        const roles = ["Full Stack Developer.", "MERN Stack Engineer.", "AI App Builder.", "LLM Integrator."];
+        const roles = ["A Software Engineer", "AI Developer"];
         const el = document.querySelector('.header-content .right-header .name');
         if (!el) return;
 
