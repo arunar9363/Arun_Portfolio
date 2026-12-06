@@ -21,16 +21,16 @@ export default function About() {
             <SectionHeading id="about-title" title="About me" />
             <ScrollReveal className="about-container" from="up" data-cursor-surface="glow">
                 <p>
-                    I’m Arun, a developer based in Gurugram. I like taking an idea that’s still a little vague and building the first version someone can actually use. I enjoy both sides of that work, from putting the interface together in React to figuring out what the API or model needs to do behind it.
+                    I’m Arun, a software engineer based in Gurugram. I like building AI features people can actually use. I enjoy figuring out what context a model needs, which tools it can call, and how to make the result useful in the app.
                 </p>
                 <p>
-                    I finished my B.Tech in Information Technology at Galgotias College of Engineering and Technology in 2026. Building Nyris AI got me thinking about what makes AI feedback useful. When someone uploads a resume, they need a specific suggestion they can act on and a clear reason behind it.
+                    At Ethara AI, I built a harness for Model Context Protocol (MCP) tool calling and a lightweight server to support tool execution. I also worked on structured training data and prompt refinement.
                 </p>
                 <p>
-                    At Ethara AI, I spent time looking closely at model answers that sounded convincing but missed an instruction or made a claim the input couldn’t support. That experience shapes how I build now. I want to see what happens when the input is messy, and I care about giving people a way to check the answer for themselves.
+                    I finished my B.Tech in Information Technology at Galgotias College of Engineering and Technology in 2026. Building Nyris AI taught me to make model output actionable. The app compares a resume with a job description and suggests specific changes a candidate can make.
                 </p>
                 <p>
-                    I’m looking for a full-stack or AI engineering role where I can own a feature through to release and learn from the people who use it.
+                    I’m looking for an AI engineering role where I can take a feature from prototype to release and learn from the people who use it.
                 </p>
                 <ResumeButton />
             </ScrollReveal>
