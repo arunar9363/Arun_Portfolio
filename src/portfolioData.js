@@ -17,52 +17,48 @@ export const linkedinUrl = 'https://www.linkedin.com/in/arun-pratap-singh-944491
 
 export const skillGroups = [
   {
-    title: "Languages",
-    skills: ["Python", "JavaScript (ES6+)", "Java", "C++", "SQL"]
+    title: "Programming Languages",
+    skills: ["Python", "JavaScript", "TypeScript", "Java", "SQL"]
   },
   {
-    title: "AI & LLMs",
+    title: "Frontend Development",
+    skills: ["React.js", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "Zustand"]
+  },
+  {
+    title: "Backend Development",
+    skills: ["Node.js", "Express.js", "FastAPI", "REST APIs", "JWT", "API Integration"]
+  },
+  {
+    title: "Generative AI & LLMs",
     skills: [
-      "LLM & VLM Evaluation",
-      "Groq & LLaMA Integration",
-      "AI Agent Frameworks",
+      "LLM Integration",
+      "RAG",
       "Prompt Engineering",
+      "AI Agents",
       "NLP",
-      "Vector Embeddings"
+      "Vector Embeddings",
+      "LLM/VLM Evaluation"
     ]
   },
   {
-    title: "Backend & Databases",
-    skills: [
-      "Node.js", "Express.js", "FastAPI", "REST APIs", "MongoDB", "Firebase", "Firestore", "JWT Authentication"
-    ]
+    title: "AI Frameworks & APIs",
+    skills: ["LangChain", "LangGraph", "Hugging Face", "Gemini API", "Groq API"]
   },
   {
-    title: "Frontend",
-    skills: ["React.js", "HTML5 & CSS3", "Tailwind CSS", "Bootstrap", "Responsive Design", "Vite"]
+    title: "AI/ML Libraries",
+    skills: ["Scikit-Learn", "PyTorch", "TensorFlow", "Keras", "Pandas", "NumPy", "OpenCV", "Librosa"]
   },
   {
-    title: "Machine Learning & Data",
-    skills: ["Scikit-learn", "Pandas", "NumPy", "Matplotlib", "TensorFlow & Keras (Basics)"]
+    title: "Databases",
+    skills: ["MongoDB", "MySQL", "Firebase", "Firestore", "Vector Databases"]
   },
   {
-    title: "Tools & Practices",
-    skills: [
-      "Git & GitHub",
-      "VS Code",
-      "Postman",
-      "npm",
-      "CI/CD",
-      "Docker",
-      "Vercel",
-      "Netlify",
-      "Render",
-      "Firebase Hosting",
-      "Data Structures & Algorithms",
-      "Problem Solving",
-      "Team Collaboration",
-      "Communication"
-    ]
+    title: "Software Engineering",
+    skills: ["OOP", "DSA", "SDLC", "Agile", "Debugging", "Unit Testing", "SOLID Principles"]
+  },
+  {
+    title: "Tools & Deployment",
+    skills: ["Git", "GitHub", "Docker", "Postman", "CI/CD", "Vercel", "Netlify", "Render"]
   }
 ];
 

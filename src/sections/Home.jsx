@@ -42,7 +42,7 @@ export default function Home() {
                 <h1 id="home-title" className="name">Arun Pratap Singh</h1>
                 <RoleText />
                 <p>
-                    I build full-stack web applications and integrate generative AI using React.js, Node.js, Python, and FastAPI. My projects span digital health, resume analysis, and multimodal sentiment analysis.
+                    I build AI applications end to end, including the infrastructure that lets models use tools. At Ethara AI, I built an MCP tool-calling harness and a lightweight server. My projects match resumes to job descriptions, summarize health reports, and analyze sentiment across text, audio, and video.
                 </p>
                 <div className="hero-actions" data-cursor-surface="glow">
                     <ResumeButton />
