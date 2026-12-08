@@ -28,7 +28,12 @@ export default function ProjectDetail({ project }) {
                             <section>
                                 <h2>What I built</h2>
                                 <ul className="project-features">
-                                    {project.description.map(feature => <li key={feature}>{feature}</li>)}
+                                    {project.description.map(({ title, text }) => (
+                                        <li key={title}>
+                                            <h3>{title}</h3>
+                                            <p>{text}</p>
+                                        </li>
+                                    ))}
                                 </ul>
                             </section>
                             <section>

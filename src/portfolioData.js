@@ -1,3 +1,4 @@
+import pptGenTool from '../img/ppt-gen-tool.png';
 import golfgives from '../img/golfgives.png';
 import nyris from '../img/nyris.png';
 import synid from '../img/synid.png';
@@ -102,17 +103,59 @@ export const timeline = [
 
 export const projects = [
   {
+    id: "ppt-gen-tool",
+    category: "Web apps",
+    image: pptGenTool,
+    alt: "PPT-Gen Tool presentation studio with a slide canvas, thumbnails, and export options",
+    title: "PPT-Gen Tool",
+    summary: "A presentation studio that turns Markdown into editable PowerPoint slides with a live preview and custom themes.",
+    stack: "JavaScript, Node.js, Express.js, Marked, PptxGenJS, Groq API",
+    description: [
+      {
+        title: "Markdown to slide plan",
+        text: "Built a workflow for file uploads, drag and drop, and pasted Markdown. The Express backend parses the document with Marked, uses headings to organize the deck, and turns paragraphs, lists, and tables into slide content. Audience and target length help guide the plan."
+      },
+      {
+        title: "Presentation editor",
+        text: "Built a slide canvas with thumbnail navigation for reviewing the deck. Users can edit slide titles, content, and speaker notes, add or duplicate slides, change their order, and switch between three themes. Drafts are saved in the browser."
+      },
+      {
+        title: "Editable PowerPoint export",
+        text: "Used PptxGenJS to export the slide plan as a 16:9 PowerPoint. Text and tables remain editable in PowerPoint, and the export wraps and sizes long titles to fit the slide layout."
+      },
+      {
+        title: "Server-side planning options",
+        text: "The studio uses a Markdown parser for its standard build. The server also offers Groq-assisted planning when a key is configured, so clients can request model-generated slide content through the API."
+      }
+    ],
+    sourceUrl: "https://github.com/arunar9363/pptgen_tool",
+    demoUrl: "https://ppt-gen-tool.onrender.com/"
+  },
+  {
     id: "golfgives",
     category: "Web apps",
     image: golfgives,
     alt: "GolfGives – Golf Charity Platform",
     title: "GolfGives – Golf Charity Platform",
     summary: "A subscription platform where golfers log their scores, enter monthly prize draws, and support verified charities.",
-    stack: "React.js, Node.js, MongoDB, Stripe, REST API",
+    stack: "React.js, Node.js, MongoDB, Express.js, Stripe, Mongoose, node-cron, Recharts",
     description: [
-      "Built monthly (₹999) and yearly (₹9,999) subscriptions with Stripe Checkout, along with Stableford score logging and charity donations.",
-      "Implemented a draw engine with random and algorithmic modes, rolling five-score logic, tiered prizes, jackpot rollover, and monthly scheduling with node-cron.",
-      "Built an admin panel to manage users and charities, simulate draws, verify winners and mark payouts, and monitor revenue with Recharts."
+      {
+        title: "Membership and charitable giving",
+        text: "Integrated Stripe Checkout for monthly and yearly plans and used webhooks to update membership status in MongoDB. Subscribers select a charity, set their contribution percentage, and manage billing through Stripe's customer portal."
+      },
+      {
+        title: "Stableford score history",
+        text: "Built score entry for Stableford values from 1 to 45, with optional course information and notes. The backend keeps a rolling list of five scores per golfer and uses the scores from active subscribers to determine draw matches."
+      },
+      {
+        title: "Draw engine and prize allocation",
+        text: "Implemented uniform random draws and a weighted mode that favors less frequently recorded scores. The engine assigns prizes by three, four, or five matches, splits each tier across its winners, and carries forward an unclaimed jackpot. A monthly job schedules draws, and admins can simulate the result before publishing."
+      },
+      {
+        title: "Claims and administration",
+        text: "Built a workflow for winners to submit proof and track the status of their claims. The admin dashboard supports claim review and payout tracking, user and charity management, and revenue and subscription charts."
+      }
     ],
     sourceUrl: "https://github.com/arunar9363/GolfGives",
     demoUrl: "https://golfcharity-f3j8.onrender.com/"
@@ -123,11 +166,25 @@ export const projects = [
     image: nyris,
     alt: "Nyris AI – AI Resume Platform",
     title: "Nyris AI – AI Resume Platform",
-    summary: "A resume review tool that compares a candidate’s experience with a job description and suggests what to improve.",
-    stack: "React.js, Node.js, Groq API, LLaMA 3, NLP, Vector Embeddings",
+    summary: "A resume builder and review platform with job-specific tailoring, ATS readiness checks, and downloadable drafts.",
+    stack: "React.js, Node.js, MongoDB, Express.js, Vite, Groq API, PDFKit",
     description: [
-      "Integrated LLaMA 3 through the Groq REST API to analyze resumes and job descriptions and generate tailored recommendations.",
-      "Used prompt engineering, NLP keyword extraction, and vector embeddings to identify skill gaps and match resumes to job requirements."
+      {
+        title: "Resume import and editing",
+        text: "Built the resume editor around structured fields for contact information, experience, education, skills, and projects. It can prefill those sections from a text-based PDF, Word document, plain text file, or supported LaTeX commands. Users can correct the imported data beside a live preview."
+      },
+      {
+        title: "Job matching and ATS readiness",
+        text: "Implemented a rule-based checker that separates required and preferred job terms and looks for evidence in experience and project descriptions. It also checks basic document readability and contact details and shows which findings contributed to its readiness estimate."
+      },
+      {
+        title: "Tailoring and resume feedback",
+        text: "Built an optimizer that compares a resume with a job posting and opens a customized draft for review. Groq can suggest wording and read a screenshot of the posting when configured. A separate feedback tool reviews whether bullets describe specific actions, scope, and outcomes."
+      },
+      {
+        title: "Preview, exports, and history",
+        text: "Added layout and paper-size options, with a plain-text preview for checking reading order. Drafts export to PDF, Word, or text, and signed-in users can reopen saved resumes and reports from their history."
+      }
     ],
     sourceUrl: "https://github.com/arunar9363/Nyris-AI",
     demoUrl: "https://nyris.in"
@@ -139,11 +196,24 @@ export const projects = [
     alt: "SYNID AI – AI Chat Application",
     title: "SYNID AI – AI Chat Application",
     summary: "A multi-model chat app with streaming responses, searchable conversation history, and customizable AI personas.",
-    stack: "React.js, Node.js, MongoDB, REST API, Groq Inference",
+    stack: "React.js, Node.js, MongoDB, Express.js, Vite, Groq API",
     description: [
-      "Built the chat application with the MERN stack and integrated Groq inference for real-time token streaming and multiple model choices.",
-      "Implemented persistent conversation history and full-text search with per-user data isolation.",
-      "Added custom personas, system prompts, and message editing with conversation replay."
+      {
+        title: "Streaming and model selection",
+        text: "Integrated Groq with an Express chat endpoint that streams replies to the React interface as they arrive. Users can choose a model and stop an in-progress reply. The app preserves saved conversation history when a stream fails or is stopped."
+      },
+      {
+        title: "Browser sessions and chat ownership",
+        text: "Used server-issued HttpOnly cookies to identify browser sessions and MongoDB to store conversations and personas. The server checks session ownership before reading, searching, exporting, or changing saved records."
+      },
+      {
+        title: "Editing and retrying conversations",
+        text: "Implemented two ways to revisit a turn. Editing an earlier message starts a separate chat from that point, while retrying the latest reply replaces that reply within the current chat."
+      },
+      {
+        title: "History and personalization",
+        text: "Added search, pinning, renaming, and exports in Markdown or JSON. Saved personas and custom instructions help users reuse the same chat style or task instructions across conversations."
+      }
     ],
     sourceUrl: "https://github.com/arunar9363/SYNID-AI",
     demoUrl: "https://synidai.onrender.com/"
@@ -155,11 +225,24 @@ export const projects = [
     alt: "DoctorXcare Smart Health Assistant",
     title: "DoctorXcare Smart Health Assistant",
     summary: "A health dashboard for reviewing reports, tracking vital signs, and supporting symptom assessment.",
-    stack: "React.js, Node.js, Python, Firebase, Recharts, AI Agents, NLP",
+    stack: "React.js, Node.js, Python, FastAPI, Firebase, Firestore, Groq API, Gemini, Recharts, Google Places API",
     description: [
-      "Built a full-stack healthcare application with AI-assisted symptom assessment, health monitoring, and triage workflows.",
-      "Integrated medical report analysis through backend APIs to extract clinical information and generate structured summaries.",
-      "Built Recharts dashboards to visualize vital-sign trends and support chronic health monitoring."
+      {
+        title: "Guided symptom interviews",
+        text: "Built a symptom checker that asks follow-up questions and produces a care-guidance report. The interview can finish early when it flags urgent symptoms. A separate Groq-powered consultation supports typed and spoken answers with browser read-aloud controls."
+      },
+      {
+        title: "Lab reports and vital-sign trends",
+        text: "Built a FastAPI service that validates PDF and image uploads and sends them to Gemini for a structured summary. Users can save report-derived measurements or enter readings by hand, then explore their history and trends in Recharts."
+      },
+      {
+        title: "Health information and facility search",
+        text: "Added a searchable disease library and a Node endpoint that combines WHO news and outbreak updates. Users can bookmark diseases and search for nearby facilities with Google Places, with a direct Google Maps link as a fallback."
+      },
+      {
+        title: "Account data and API boundaries",
+        text: "Used Firebase Authentication for sign-in and Firestore for saved records. The React client sends Firebase ID tokens to protected Node and FastAPI routes, where the server verifies the user before handling the request."
+      }
     ],
     sourceUrl: "https://github.com/arunar9363/DoctorXCare",
     demoUrl: "https://doctorcare-x.vercel.app/"
@@ -170,26 +253,50 @@ export const projects = [
     image: sentimentAnalysis,
     alt: "Screenshot of the Multimodal AI Sentiment Analysis homepage",
     title: "Multimodal AI Sentiment Analysis System",
-    summary: "A Python system that analyzes sentiment and emotion across text, audio, and video.",
-    stack: "Python, NLP, Scikit-learn, AI Agents, Speech Processing",
+    summary: "A wellbeing check-in app that combines written notes with audio and video observations and produces reports users can revisit.",
+    stack: "Python, FastAPI, React.js, Node.js, Express.js, MongoDB, OpenCV, Librosa, Transformers, Groq API, PDFKit",
     description: [
-      "Built a Python pipeline that classifies sentiment and analyzes emotion across audio, video, and text.",
-      "Coordinated AI agents for each input type and combined their classification results into a summary."
+      {
+        title: "Check-in and report workflow",
+        text: "Built a React interface for submitting a written note, an audio recording, a video, or a combination of the three. Express receives the check-in and coordinates separate Python services. MongoDB stores check-in records, and PDFKit exports saved reports."
+      },
+      {
+        title: "Written language analysis",
+        text: "The text service uses LangID to identify English input and combines DistilRoBERTa and VADER to analyze wording. The report treats what the user writes as their own account and handles limited evidence from short or unclear notes."
+      },
+      {
+        title: "Audio and video observations",
+        text: "OpenCV YuNet checks for visible faces in sampled video frames. Silero detects speech, while Librosa measures features of the recording and FFmpeg extracts audio from video when needed. The report describes the signals the services can observe in the recording."
+      },
+      {
+        title: "Report synthesis and reflection",
+        text: "A separate reasoning service sends selected text signals and recording measurements to Groq for a structured summary. The report presents these observations in plain language, with practical next steps and questions for personal reflection."
+      }
     ],
     sourceUrl: "https://github.com/arunar9363/Multimodal-AI-Sentiment-Analysis-System-_MAC",
     demoUrl: "https://mac-jlzf.onrender.com/"
   },
   {
     id: "wizzart",
-    category: "AI apps",
+    category: "Web apps",
     image: wizzart,
-    alt: "WizzArt Project",
-    title: "WizzArt – AI Image Generator",
-    summary: "A prompt-based image generator with a wizard-themed interface and an interactive gallery.",
-    stack: "HTML, CSS, JavaScript, AI Image Generation API",
+    alt: "WizzArt wizard-themed image discovery website",
+    title: "WizzArt – Prompt-Based Image Discovery",
+    summary: "A wizard-themed image search app that turns prompts into downloadable photo galleries.",
+    stack: "HTML, CSS, JavaScript, Node.js, Express.js, Unsplash API",
     description: [
-      "Built a wizard-themed interface for entering text prompts and generating images through an AI image API.",
-      "Created an interactive gallery and responsive, animated components that work across desktop and mobile."
+      {
+        title: "Prompt-driven image search",
+        text: "Built the Magic Forge form to accept a text prompt and a result count from one to four. The browser sends those choices to an Express endpoint, which searches the Unsplash photo catalog and returns matching image URLs."
+      },
+      {
+        title: "Gallery and downloads",
+        text: "Built the Spellbook gallery to show loading cards while a request runs and update them with the returned images. Each result has a download control that fetches the image and saves it as a file. The interface gives users feedback when a request or download fails."
+      },
+      {
+        title: "Themed browser experience",
+        text: "Used HTML, CSS, and vanilla JavaScript for the wizard-themed interface. The page highlights the active navigation section as users scroll and moves them to the results gallery when they submit the form."
+      }
     ],
     sourceUrl: "https://github.com/arunar9363/WizzArt",
     demoUrl: "https://wizz-art-chamber.vercel.app/"
