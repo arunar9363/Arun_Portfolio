@@ -1,3 +1,4 @@
+import studyDesk from '../img/studydesk.png';
 import pptGenTool from '../img/ppt-gen-tool.png';
 import golfgives from '../img/golfgives.png';
 import nyris from '../img/nyris.png';
@@ -102,6 +103,35 @@ export const timeline = [
 ];
 
 export const projects = [
+  {
+    id: "studydesk",
+    category: "Web apps",
+    image: studyDesk,
+    alt: "StudyDesk dashboard showing three interview handbooks, today's plan, and weekly study progress",
+    title: "StudyDesk – Engineering Study Planner",
+    summary: "An engineering interview prep workspace with role-specific handbooks, study roadmaps, a daily planner, and optional AI practice.",
+    stack: "React.js, Vite, Node.js, MongoDB, SQLite, Groq API",
+    description: [
+      {
+        title: "Interview handbooks and roadmaps",
+        text: "Integrated handbooks for AI Engineer, AI Full Stack Engineer, and Java Software Engineer interviews, with checklists and coding exercises. Each handbook provides 7-day and 21-day roadmaps. Learners choose a start date, add study days to their planner, and see the roadmap update as they complete linked tasks."
+      },
+      {
+        title: "Daily planning and focus tracking",
+        text: "Built a dashboard for daily tasks and weekly progress, along with a focus timer, study log, and journal. The browser stores tasks, focus sessions, journal entries, and handbook checklists so learners can pick up where they left off."
+      },
+      {
+        title: "Built-in and AI-assisted practice",
+        text: "Added built-in quizzes and flashcards for software engineering and AI topics. An optional server-side Groq integration generates practice questions, flashcards, explanations, and notes summaries tailored to the selected track. Learners can also request feedback on journal entries."
+      },
+      {
+        title: "Progress comparisons with friends",
+        text: "Built a share-key flow for comparing total focus time, completed tasks, and study sessions with friends. The service stores profile names and aggregate totals in MongoDB Atlas in production and SQLite in local development. Tasks and journal entries stay in the learner's browser."
+      }
+    ],
+    sourceUrl: "https://github.com/arunar9363/studyplanner",
+    demoUrl: "https://studyplanner-zv7u.onrender.com/#overview"
+  },
   {
     id: "ppt-gen-tool",
     category: "Web apps",
