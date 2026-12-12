@@ -66,36 +66,31 @@ export const skillGroups = [
 
 export const timeline = [
   {
-    icon: "fas fa-briefcase",
     duration: "May 2026 – Nov 2026",
     title: "Software Engineer / AI-ML Data Specialist",
     organization: "Ethara AI, Gurugram",
     description: "Built an MCP tool-calling harness and a lightweight server. Transformed training data, verified metadata, and refined model responses."
   },
   {
-    icon: "fas fa-briefcase",
-    duration: "2022 - 2026",
+    duration: "2022 – 2026",
     title: "Bachelor of Technology",
     organization: "Galgotias College of Engineering and Technology, Greater Noida",
     description: "Completed a Bachelor of Technology in Information Technology."
   },
   {
-    icon: "fas fa-laptop-code",
     duration: "Nov 2023",
     title: "Web Development Intern",
     organization: "CodSoft (Remote)",
     description: "Built responsive React.js and JavaScript applications with reusable components. Integrated REST APIs, debugged frontend behavior, and applied state management and cross-browser testing."
   },
   {
-    icon: "fas fa-graduation-cap",
-    duration: "2021 - 2022",
+    duration: "2021 – 2022",
     title: "Intermediate",
     organization: "Sumitra Public Inter College Sitapur",
     description: "Mathematics, Physics, and Computer Science. These subjects sparked my interest in technology and laid the groundwork for my career in Information Technology."
   },
   {
-    icon: "fas fa-school",
-    duration: "2019 - 2020",
+    duration: "2019 – 2020",
     title: "High School",
     organization: "Sumitra Public Inter College Sitapur",
     description: "Completed high school with a strong academic foundation, developing analytical and problem-solving skills. Built a keen interest in Mathematics and Science that fueled my passion for technology."

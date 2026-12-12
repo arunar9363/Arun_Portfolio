@@ -5,6 +5,25 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arun Pratap Singh | Portfolio</title>
+    <script>
+        if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+            const previousRestoration = history.scrollRestoration;
+            history.scrollRestoration = 'manual';
+
+            if (location.hash) {
+                const url = new URL(location.href);
+                url.hash = '';
+                history.replaceState(history.state, '', url);
+            }
+
+            window.addEventListener('pageshow', () => {
+                requestAnimationFrame(() => {
+                    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+                    history.scrollRestoration = previousRestoration;
+                });
+            }, { once: true });
+        }
+    </script>
     <link rel="icon" type="image/png" href="/img/ar_logo.png">
     <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
